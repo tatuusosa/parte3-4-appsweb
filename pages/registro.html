@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro | Distribuidora Luna</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="icon" href="../assets/img/logoL.jpeg" type="image/png" />
+</head>
+<body>
+
+  <header class="main-header">
+    <div class="header-flex">
+      <div class="logo">
+        <a href="index.html"><img src="../assets/img/logoL.jpeg" alt="Distribuidora Luna"></a>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="carrito.html">Carrito</a></li>
+          <li><a href="login.html">Iniciar Sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inicio">
+    <h1>Crear Cuenta</h1>
+    <form id="formRegistro" style="max-width: 400px; margin: auto;">
+      <div style="margin-bottom: 1rem;">
+        <input type="text" id="nombre" placeholder="Nombre completo" required style="width: 100%; padding: 10px; border-radius: 8px;" />
+      </div>
+      <div style="margin-bottom: 1rem;">
+        <input type="email" id="email" placeholder="Correo electrónico" required style="width: 100%; padding: 10px; border-radius: 8px;" />
+      </div>
+      <div style="margin-bottom: 1rem;">
+        <input type="password" id="password" placeholder="Contraseña" required style="width: 100%; padding: 10px; border-radius: 8px;" />
+      </div>
+      <button type="submit" class="btn-1" style="width: 100%;">Registrarme</button>
+    </form>
+    <p style="margin-top: 1rem;">¿Ya tenés cuenta? <a href="login.html">Iniciá sesión</a></p>
+  </main>
+
+  <footer class="footer">
+    © 2025 Distribuidora Luna | Todos los derechos reservados
+  </footer>
+
+  <script src="../assets/js/registro.js"></script>
+</body>
+</html>
